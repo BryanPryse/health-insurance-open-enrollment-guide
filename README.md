@@ -20,30 +20,21 @@ Ask Claude something like:
 - "Is the high deductible plan worth it if I see a specialist every month?"
 - "What are the 2027 HSA and FSA limits?"
 
-Claude asks for each plan's Summary of Benefits and Coverage, builds low, expected and high scenarios with you, runs the bundled calculator, and explains the result.
+Claude asks for each plan's Summary of Benefits and Coverage, builds low, expected and high scenarios with you, works out each plan's yearly cost step by step, and explains the result.
 
 ## What is inside
 
 | Path | Purpose |
 | --- | --- |
 | `skills/health-plan-open-enrollment/SKILL.md` | The workflow Claude follows |
-| `skills/health-plan-open-enrollment/scripts/plan_cost.py` | The cost calculator (Python 3 standard library, no network access) |
 | `skills/health-plan-open-enrollment/reference/2027-numbers.md` | Verified 2027 limits with sources |
-| `skills/health-plan-open-enrollment/reference/calculator-input.md` | Calculator input format and the method, step by step |
-| `skills/health-plan-open-enrollment/examples/` | A complete example input |
-| `tests/test_plan_cost.py` | Tests with hand-checked answers |
+| `skills/health-plan-open-enrollment/reference/how-to-calculate.md` | The cost method, step by step, with a worked example |
 
-Run the calculator yourself:
-
-```
-python3 skills/health-plan-open-enrollment/scripts/plan_cost.py skills/health-plan-open-enrollment/examples/employer-ppo-vs-hdhp-family.json --spending-curve
-```
-
-Run the tests: `python3 -m unittest discover -s tests -v`
+The plugin is instructions and reference text only. It contains no scripts.
 
 ## Privacy
 
-The plugin has no server and sends nothing anywhere. The calculator runs inside the person's Claude session on the numbers they provide.
+The plugin has no server and sends nothing anywhere. Claude does the arithmetic inside the person's own session, on the numbers they provide.
 
 ## Limits
 
