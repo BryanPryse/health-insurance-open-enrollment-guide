@@ -18,5 +18,10 @@
     "ACA marketplace",
     "benefits"
   ],
-  "homepage": "https://octo-props.com"
+  "homepage": "https://octo-props.com",
+  "repository": "https://github.com/BryanPryse/health-insurance-open-enrollment-guide",
+  "documentationUrl": "https://octo-props.com/",
+  "supportUrl": "https://octo-props.com/legal",
+  "privacyPolicyUrl": "https://octo-props.com/privacy",
+  "termsOfServiceUrl": "https://octo-props.com/terms"
 }
