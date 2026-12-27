@@ -1,0 +1,22 @@
+{
+  "name": "health-insurance-open-enrollment-guide",
+  "displayName": "Health Insurance & HSA Plan Comparison",
+  "version": "1.0.0",
+  "description": "Compare health plans at open enrollment: total yearly cost under low, expected and high use, HSA and FSA rules, and 2027 limits from IRS and CMS sources.",
+  "author": {
+    "name": "Octo Props",
+    "email": "support@octo-props.com",
+    "url": "https://octo-props.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "health insurance",
+    "open enrollment",
+    "HSA",
+    "FSA",
+    "HDHP",
+    "ACA marketplace",
+    "benefits"
+  ],
+  "homepage": "https://octo-props.com"
+}
