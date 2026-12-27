@@ -1,6 +1,6 @@
 # How to calculate each plan's yearly cost
 
-Follow these steps in order for every plan and every scenario. Run the same care through every plan so the comparison is like for like. If a code or calculation tool is available, use it for the arithmetic; otherwise write out each step. Check the method against the worked example at the end before showing results.
+Follow these steps in order for every plan and every scenario. Run the same care through every plan so the comparison is like for like. If a calculation tool is available, use it for the arithmetic; otherwise write out each step. Check the method against the worked example at the end before showing results.
 
 ## What to gather for each plan
 

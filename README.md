@@ -30,7 +30,7 @@ Claude asks for each plan's Summary of Benefits and Coverage, builds low, expect
 | `skills/health-plan-open-enrollment/reference/2027-numbers.md` | Verified 2027 limits with sources |
 | `skills/health-plan-open-enrollment/reference/how-to-calculate.md` | The cost method, step by step, with a worked example |
 
-The plugin is instructions and reference text only. It contains no scripts.
+The plugin is instructions and reference text only.
 
 ## Privacy
 

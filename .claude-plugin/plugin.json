@@ -1,7 +1,7 @@
 {
   "name": "health-insurance-open-enrollment-guide",
   "displayName": "Health Insurance & HSA Plan Comparison",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Compare health plans at open enrollment: total yearly cost under low, expected and high use, HSA and FSA rules, and 2027 limits from IRS and CMS sources.",
   "author": {
     "name": "Octo Props",

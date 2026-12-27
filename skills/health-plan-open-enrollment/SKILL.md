@@ -46,7 +46,7 @@ Make Low, Expected and High scenarios for each person covered: visits by type, p
 
 ## Step 4. Work out the costs
 
-Read `reference/how-to-calculate.md` and follow it for every plan and scenario. If a code or calculation tool is available, use it for the arithmetic. Work through care one item at a time, because the deductible or a cap can be reached partway through a year.
+Read `reference/how-to-calculate.md` and follow it for every plan and scenario. If a calculation tool is available, use it for the arithmetic. Work through care one item at a time, because the deductible or a cap can be reached partway through a year.
 
 Before showing results, check that:
 
@@ -58,7 +58,7 @@ Before showing results, check that:
 
 1. Lead with a one-line answer: which plan costs the least at expected use, and which protects best in a bad year (worst case).
 2. Show a table of yearly cost by plan (premium, employer money, Low, Expected, High, worst case), then 2 to 4 bullets on what drives the difference: the premium gap, the deductible, copays versus coinsurance, employer HSA or HRA money.
-3. If it helps, use the spending curve to say roughly where the ranking flips (for example, "the PPO only comes out ahead if one person's medical bills pass about $X").
+3. If it helps, use the spending curve to say roughly where the ranking flips (for example, "the PPO only comes out ahead if one person's medical bills pass about $6,000").
 4. HSA-eligible plans: say how much more the person can put in (HSA room in Step 5 of the method). Mention that HSA money stays in the account from year to year and goes with them if they change jobs; that a general-purpose health FSA or HRA (check a spouse's too) generally blocks HSA contributions while a limited-purpose one does not; and that contributions stop once they enroll in Medicare.
 5. Health FSAs: the 2027 limit and the use-it-or-lose-it rule, with the plan's carryover or grace period if it has one.
 6. Marketplace plans: the enhanced premium tax credits have expired, so households above 400% of the federal poverty level no longer qualify for premium tax credits, and the caps on paying back excess credits are gone starting with tax year 2026; tell them to report income changes during the year. Marketplace bronze and catastrophic plans can now be HSA-eligible.
